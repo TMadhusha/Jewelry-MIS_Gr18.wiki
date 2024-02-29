@@ -1,4 +1,4 @@
-**# Welcome to the Jewelry Shop Management System**
+**# Welcome to Jewelry Shop Management System**
 ## This is our 3rd year group project. 
 ## This project is developed for Italy Silver Choice that located in Nittambuwa.
-![Our Collection](C:\Users\user\Desktop\Madhu\My documents\Campus\3rd year\Group project\SRS\UI)
+![Our Collection](https://i.pinimg.com/564x/ce/2c/6a/ce2c6a91f284119b9fe6c6f4ceae421e.jpg)
